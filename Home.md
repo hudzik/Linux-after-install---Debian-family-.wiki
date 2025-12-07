@@ -1,0 +1,12 @@
+8-12-2025 https://sparkylinux.org/download/stable/
+
+lxqt-config-globalkeyshortcuts
+
+https://github.com/davatorium/rofi
+
+sudo apt install rofi
+
+-- in lxqt-runner - power off is not working
+
+rofi -show run
+
