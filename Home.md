@@ -13,3 +13,8 @@ rofi -show run
 qterm is more advanced than xterm
 
 
+sudo apt update
+sudo apt install zsh -y
+
+
+
