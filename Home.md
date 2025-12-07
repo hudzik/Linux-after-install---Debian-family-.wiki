@@ -12,9 +12,12 @@ rofi -show run
 
 qterm is more advanced than xterm
 
-
 sudo apt update
-sudo apt install zsh -y
+sudo apt install mc git zsh neovim -y
+
+sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
+
+
 
 
 
