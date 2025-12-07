@@ -10,3 +10,6 @@ sudo apt install rofi
 
 rofi -show run
 
+qterm is more advanced than xterm
+
+
