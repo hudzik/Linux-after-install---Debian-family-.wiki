@@ -18,6 +18,10 @@ sudo apt install mc git zsh neovim -y
 sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
 
 
+https://xmind.com/thank-you-for-downloading?download=linux_deb
+
+
+
 
 
 
